@@ -4,12 +4,18 @@
 
 | 文件 | 说明 |
 | --- | --- |
-| [floor-plan.svg](floor-plan.svg) | 按尺寸绘制的 2D 平面图（推荐打开） |
+| [floor-plan.svg](floor-plan.svg) | 矩形一层 2D 平面图（推荐打开） |
 | [floor-plan.png](floor-plan.png) | 同一张图的位图预览 |
-| [embedded-office-2d-floor-plan.png](embedded-office-2d-floor-plan.png) | 效果示意（分区色彩，细节以 SVG 为准） |
-| [generate_floor_plan.py](generate_floor_plan.py) | 重新生成 SVG 的脚本 |
+| [cruciform.md](cruciform.md) | 十字形办公区网上案例与用法 |
+| [cruciform-floor-plan.svg](cruciform-floor-plan.svg) | 十字四翼示意平面 |
+| [cruciform-floor-plan.png](cruciform-floor-plan.png) | 十字平面预览 |
+| [embedded-office-2d-floor-plan.png](embedded-office-2d-floor-plan.png) | 矩形方案效果示意 |
+| [generate_floor_plan.py](generate_floor_plan.py) | 生成矩形平面 |
+| [generate_cruciform.py](generate_cruciform.py) | 生成十字平面 |
 
 核心原则：**静（软件办公）→ 半静（调试实验室）→ 脏/热（焊接室）** 单向隔离。样品从仓库进，样机从实验室出。客户参观止于前台、展厅、会议室，不进焊接室。
+
+若场地是十字形标准层（中心核 + 四翼），见 [cruciform.md](cruciform.md)：北翼对外、西翼软件、东翼硬件、南翼实验室/焊接，中心只放 Hub。
 
 ## 平面怎么读
 
@@ -127,6 +133,18 @@
 
 ## 参考
 
+### 十字形办公区
+
+- 案例与用法：[cruciform.md](cruciform.md)
+- Stockley Park 十字办公（翼进深 13.5 m，楼梯在翼端）：<https://www.building.co.uk/focus/case-study-1-no-8-the-square-stockley-park/2677.article>
+- Arup Journal 1998-3（Stockley Park 平面概念）：<https://www.arup.com/globalassets/downloads/arup-journal/the-arup-journal-1998-issue-3.pdf>
+- 伦敦 55 Broadway 十字塔楼：<https://content.tfl.gov.uk/research-guide-8-55-broadway.pdf>
+- Place Ville Marie 十字塔 / Sid Lee：<https://metropolismag.com/projects/sid-lee-architecture-montreal-place-ville-marie/>
+- Gowling WLG 十字楼板室内（中心 Hub + 三翼）：<https://www.archello.com/project/gowling-wlg-offices>
+- 天筠工业办公组团（模块拼 I/T/L/十字）：<https://lingganlb.com/index/index/detail.html?code=A7517266021138728335>
+- 山大地纬软件园（四叶交汇 Hub）：<https://www.archiposition.com/items/20211228111928>
+- 超高层核心筒「十」字电梯厅：<https://www.onewedesign.com/xingyezixun/13-611.html>
+
 ### 办公 + 实验室案例（平面/分区）
 
 - 信步科技福田：<http://www.archina.com/index.php?a=show&g=works&id=158150&m=index>
@@ -177,4 +195,5 @@
 
 ```bash
 python3 docs/office-layout/generate_floor_plan.py
+python3 docs/office-layout/generate_cruciform.py
 ```
